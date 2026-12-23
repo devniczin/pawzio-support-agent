@@ -102,4 +102,3 @@ Built by [Nicolas Araújo](https://github.com/devniczin) — AI Website Builder 
 - **Input:** A customer question in Portuguese or English.
 - **Process:** Keyword matching for topics such as shipping, returns, payments, tracking, and contact.
 - **Output:** A canned support answer, or a fallback message pointing to human support.
-Python CLI prototype for e-commerce customer support, built for PawzioShop. Keyword-based FAQ matching — 
