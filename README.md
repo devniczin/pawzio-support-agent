@@ -50,7 +50,7 @@ Type `exit` to quit.
 
 ## Tests
 
-The test suite currently passes **6/6** tests, covering the PT/EN keyword matching and the fallback behavior.
+The included test suite covers the PT/EN keyword matching and the fallback behavior.
 
 Run them with:
 
@@ -66,7 +66,7 @@ python -m pytest -q
 .
 ├── .github/       # Repository / CI configuration
 ├── main.py        # Keyword-based support agent (starter implementation)
-├── test_main.py   # Tests for the keyword matching (6/6 passing)
+├── test_main.py   # Tests for the keyword matching
 └── README.md
 ```
 
@@ -91,11 +91,13 @@ Honest limits of the current starter version:
 
 ## Author
 
-Built by [Nicolas Araújo](https://github.com/devniczin) — AI Website Builder & Automation Specialist.
+Built by [Nicolas Araújo](https://github.com/devniczin) — Web Developer
 
-- Website: [pawzioshop.com](https://www.pawzioshop.com)
+- Website: [nicolas-araujo.pages.dev](https://nicolas-araujo.pages.dev/en)
 - Email: [araujosfcontato@gmail.com](mailto:araujosfcontato@gmail.com)
 - LinkedIn: [linkedin.com/in/nicolasaraujocc](https://www.linkedin.com/in/nicolasaraujocc/)
+
+PawzioShop is my own store, not a client.
 
 ## Input / Process / Output
 
